@@ -3,7 +3,7 @@ server:
 
 spring:
   boot:
-    message: Hello Department Service... Dineshh this side
+    message: Hello Department Service... Dineshh this side, testing spring cloud bus functionality
   datasource:
     url: jdbc:mysql://localhost:3306/${DB_NAME}
     username: ${DB_USERNAME}

@@ -3,7 +3,7 @@ server:
 
 spring:
   boot:
-    message: Hello Dineshh... From Employee Service
+    message: Hello Employee Service... Dineshh this side
   datasource:
     url: jdbc:mysql://localhost:3306/${DB_NAME}
     username: ${DB_USERNAME}

@@ -15,7 +15,19 @@ spring:
     properties:
       hibernate:
         dialect: org.hibernate.dialect.MySQLDialect
-        
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info,refresh,busrefresh"
+  health:
+    circuitbreakers:
+      enabled: true
+  endpoint:
+    health:
+      show-details: always
+      
 resilience4j:
   circuitbreaker:
     instances:
